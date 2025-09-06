@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Glenard Sarmiento – Portfolio</title>
+  <meta name="description" content="Personal website of Glenard Sarmiento – experience, projects, and contact." />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Glenard Sarmiento",
+    "jobTitle": "IT Educator",
+    "affiliation": {"@type":"CollegeOrUniversity","name":"Cebu Technological University – Danao Campus"},
+    "url": "https://example.com",
+    "sameAs": ["https://github.com/", "https://www.linkedin.com/"]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="badge" aria-hidden="true">GS</span> Glenard Sarmiento</div>
+      <nav aria-label="Main">
+        <a href="#home" class="active">Home</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="hero">
+    <div class="container">
+      <div class="card p24">
+        <h2>Hello, I am Glenard — an Educator, Builder, and Lifelong Learner.</h2> 
+        <p class="lead">I specializing in the field of Information Technology. My academic and professional interests lie in the integration of software, hardware, and human-centered design, with a focus on developing innovative systems that address practical challenges. I am dedicated to fostering student learning by combining theoretical foundations with hands-on applications, guiding them in projects that cultivate critical thinking, creativity, and problem-solving skills. At the same time, I remain committed to advancing my own expertise through continuous learning and research, ensuring that my teaching and professional practice are informed by emerging technologies and contemporary trends in the discipline.</p>
+        <div class="tags" aria-label="Skills">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">PHP</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">IoT</span>
+          <span class="tag">Research</span>
+        </div>
+        <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn" href="#portfolio">See my work</a>
+          <a class="btn" href="#contact" style="background:linear-gradient(135deg,var(--accent-2),var(--accent))">Get in touch</a>
+        </div>
+      </div>
+      <br>
+      <div class="grid grid-2">
+        <div class="card p24">
+          <h2 class="section-title">Experience</h2>
+          <div class="timeline">
+            <div class="t-item">
+              <div>
+                <strong>Faculty, BSIT</strong>
+                <div class="when">CTU Danao • 2019 – Present</div>
+              </div>
+              <p class="lead" style="margin:0">Taught courses in Information Technology</p>
+            </div>
+            <div class="t-item">
+              <div>
+                <strong>System Developer & Builder</strong>
+                <div class="when">Independent Projects 2019 – Present</div>
+              </div>
+              <p class="lead" style="margin:0">Designed and developed academic and health-related systems integrating software, hardware, and design thinking, including “RemindCare,” a smart medication reminder and health monitoring system for school clinics.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card p24">
+          <h2 class="section-title">Education</h2>
+          <div class="timeline">
+            <div class="t-item">
+              <div>
+                <strong>Master of Information Technology</strong>
+                <div class="when">Ongoing</div>
+              
+              </div>
+              <p class="lead" style="margin:0">Cebu Institute of Technology – University <br>Focused on advanced concepts in software development, data management, systems architecture, and research methodologies. The program emphasizes both theoretical foundations and practical applications of IT in solving real-world problems, preparing graduates for leadership roles in academia, industry, and innovation.</p>
+            </div>
+            
+            <div class="t-item">
+              <div>
+                <strong>BSIT</strong>
+                <div class="when">2018-2019</div>
+              </div>
+              <p class="lead" style="margin:0">Northeastern Cebu Colleges <br> Provided a strong foundation in programming, database management, networking, and systems development. The program emphasized both theoretical and practical aspects of computing, equipping graduates with skills in software engineering, web and mobile development, and IT project management.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <section id="portfolio">
+    <div class="container">
+      <h2 class="section-title">Portfolio</h2>
+      <p class="lead" style="margin-bottom:16px">Some projects and outputs. Replace the images and links with your own work.</p>
+      <div class="grid portfolio">
+        <article class="work" tabindex="0" role="button" aria-label="Open project: RemindCare">
+          <img src=images\web.JPG alt="Medical reminder dashboard"/>
+          <div class="meta">
+            <h4>RemindCare – Smart Medication Reminder</h4>
+            <p class="lead">A smart medication reminder & clinic monitoring system for CTU Danao.</p>
+            <span class="pill">PHP • MySQL • IoT</span>
+          </div>
+        </article>
+        <article class="work" tabindex="0" role="button" aria-label="Open project: RoomIntel">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1400&auto=format&fit=crop" alt="Mobile app UI"/>
+          <div class="meta">
+            <h4>RoomIntel – Find & Keep Roommates</h4>
+            <p class="lead">Mobile app concept for millennials renting in Cebu City.</p>
+            <span class="pill">Flutter • Firebase</span>
+          </div>
+        </article>
+        <article class="work" tabindex="0" role="button" aria-label="Open project: BSIT IQ-10">
+          <img src="https://images.unsplash.com/photo-1557800636-894a64c1696f?q=80&w=1400&auto=format&fit=crop" alt="Documents and charts"/>
+          <div class="meta">
+            <h4>BSIT Program Assessment (IQ‑10)</h4>
+            <p class="lead">Evaluation matrix & plan for outcomes‑based education.</p>
+            <span class="pill">OBE • QA</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container grid grid-2">
+      <div class="card p24">
+        <h2 class="section-title">Contact</h2>
+        <p class="lead">Send me a message and I’ll get back to you. This demo validates the form and opens your email app. For production, connect to a backend or services like EmailJS, Formspree, or Netlify Forms.</p>
+        <form id="contactForm" novalidate>
+          <div class="cols">
+            <div>
+              <label for="name">Your Name</label>
+              <input id="name" name="name" placeholder="Juan Dela Cruz" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Hello!" required></textarea>
+          </div>
+          <button class="btn" type="submit">Send Message</button>
+        </form>
+      </div>
+      <div class="card p24">
+        <h2 class="section-title">Location</h2>
+        <p class="lead">Sample map: CTU Danao Campus.</p>
+        <iframe title="CTU Danao Map" loading="lazy" allowfullscreen <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3274.2540277357025!2d124.02758417408393!3d10.5026205641864!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33a9bb7c8c2b3c4f%3A0xedcede8412e50fd8!2sCTU%20Danao%20Campus%20Admin%20Building!5e1!3m2!1sen!2sus!4v1756534669567!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="pill" href="mailto:glenardsarmiento1@gmail.com">glenardsarmiento1@gmail.com</a>
+          <a class="pill" href="#">LinkedIn</a>
+          <a class="pill" href="#">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">© <span id="y"></span> Glenard Sarmiento • Made with HTML, CSS & JS</div>
+  </footer>
+
+  <dialog id="lightbox" style="border:none;border-radius:16px;padding:0;max-width:900px;width:92%;background:var(--card);color:var(--text)">
+    <button id="closeLb" class="btn" style="position:absolute;right:12px;top:12px">Close</button>
+    <img id="lbImg" alt="Project preview" style="width:100%;height:auto;display:block;border-radius:16px 16px 0 0">
+    <div class="p24" id="lbMeta"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
